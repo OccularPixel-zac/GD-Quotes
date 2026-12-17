@@ -8,8 +8,13 @@
     },
     "id": "occularpixel.quotes",
     "name": "Quotes",
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "developer": "OccularPixel",
     "description": "A random quote button for Geometry Dash.",
-    "dependencies": {}
+    "dependencies": {},
+    "resources": {
+        "sprites": [
+            "resources/icon.png"
+        ]
+    }
 }

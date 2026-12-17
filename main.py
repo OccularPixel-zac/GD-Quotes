@@ -4,9 +4,10 @@ import geodepy
 geodepy.name = "Quotes"
 geodepy.id = "occularpixel.quotes"
 geodepy.desc = "A random quote button for Geometry Dash."
-geodepy.version = "v1.0.0"
+geodepy.version = "v1.1.0"
 geodepy.developer = "OccularPixel"
 geodepy.geode = "6.1.0"
+geodepy.icon = "resources/icon.png"
 
 geodepy.gd = {
     "win": "2.2091",
@@ -18,8 +19,8 @@ geodepy.gd = {
 
 @geodepy.on_menu
 def main_menu():
-    geodepy.info_button(
-        text="Quote",
+    geodepy.image_button(
+        "resources/icon.png",
         id="quotes-main-menu-button",
         parent="bottom-menu",
         on_click=show_quote,
@@ -28,8 +29,8 @@ def main_menu():
 
 @geodepy.on_menu
 def pause_menu():
-    geodepy.info_button(
-        text="Quote",
+    geodepy.image_button(
+        "resources/icon.png",
         id="quotes-pause-menu-button",
         parent="custom",
         parent_id="right-button-menu",
@@ -143,11 +144,109 @@ def show_quote():
         "Today is another opportunity for a new best.",
         "Tuff quote.",
         "Thanks for using Quotes!",
+        "Believe you can, and you're halfway there.",
+        "Make today count.",
+        "Your effort matters.",
+        "Start small. Think big.",
+        "Good things take time.",
+        "Be proud of how far you've come.",
+        "Keep moving forward.",
+        "You are stronger than your excuses.",
+        "Every day is a fresh start.",
+        "Make your own opportunities.",
+        "Choose progress over perfection.",
+        "You can always try again.",
+        "Stay curious.",
+        "Success begins with a single step.",
+        "Don't let fear stop you.",
+        "Your future is built today.",
+        "Focus on what you can control.",
+        "A little progress is still progress.",
+        "Keep your dreams alive.",
+        "Be the reason you keep going.",
+        "Nothing changes if nothing changes.",
+        "Make yourself proud.",
+        "You have more potential than you realise.",
+        "Turn your goals into plans.",
+        "Every setback is a chance to grow.",
+        "Trust the process.",
+        "Work hard and stay humble.",
+        "Don't compare your beginning to someone else's middle.",
+        "Your only competition is who you were yesterday.",
+        "Great things start with small steps.",
+        "Keep showing up.",
+        "Be patient with yourself.",
+        "You don't need permission to succeed.",
+        "Make progress at your own pace.",
+        "The best is yet to come.",
+        "A positive mind creates positive results.",
+        "Keep your head up.",
+        "Your determination is your strength.",
+        "Learn something new every day.",
+        "Do something today your future self will appreciate.",
+        "Small steps can take you far.",
+        "Never stop believing in your abilities.",
+        "You are closer than you think.",
+        "Turn your challenges into opportunities.",
+        "Keep pushing your limits.",
+        "The effort you make today matters tomorrow.",
+        "Don't let yesterday hold you back.",
+        "You are allowed to start over.",
+        "Be consistent, not perfect.",
+        "Every achievement starts with a decision.",
+        "Make every moment an opportunity.",
+        "Stay focused on your goals.",
+        "You can achieve more than you imagine.",
+        "Your hard work will pay off.",
+        "Keep your passion alive.",
+        "A challenge is an opportunity to improve.",
+        "Be brave enough to begin.",
+        "You don't have to be perfect to be great.",
+        "Let your actions speak.",
+        "Keep going, even when it's difficult.",
+        "Your mindset matters.",
+        "Progress is progress, no matter how small.",
+        "Be proud of your effort.",
+        "Make your own path.",
+        "Every day is a chance to improve.",
+        "Great results come from great effort.",
+        "Don't quit before the breakthrough.",
+        "Stay positive and keep working.",
+        "Your dreams are worth the effort.",
+        "The first step is always the hardest.",
+        "Keep learning and keep growing.",
+        "You have what it takes.",
+        "Turn your ideas into action.",
+        "Success is built one day at a time.",
+        "Don't be afraid to fail.",
+        "A better version of you starts today.",
+        "Stay strong and keep moving.",
+        "Make the impossible your next goal.",
+        "Your journey is your own.",
+        "Keep believing in the work you do.",
+        "Don't wait for the perfect moment.",
+        "Be someone you're proud of.",
+        "Your effort is never wasted.",
+        "Every new skill starts with practice.",
+        "Keep your goals bigger than your doubts.",
+        "Take the chance.",
+        "You can do hard things.",
+        "Never underestimate yourself.",
+        "The little things add up.",
+        "Keep creating your own success.",
+        "A mistake is a lesson in disguise.",
+        "Be proud of every improvement.",
+        "Your next success could be one attempt away.",
+        "Stay focused. Stay patient. Stay determined.",
+        "Don't stop growing.",
+        "Make something amazing happen.",
+        "The only limit is the one you accept.",
+        "Keep going. You've got this!"
     ]
 
-    quote_index = geodepy.random_int(0, 99)
+    quote_index = geodepy.random_int(0, 199)
     quote = quotes[quote_index]
-    geodepy.alert("Quote", quote, "Alright")
+    geodepy.alert("Quotes", quote, "Ok")
 
 
 @geodepy.on_load
